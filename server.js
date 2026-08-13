@@ -46,6 +46,7 @@ app.use('/api/blogs', blogRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/contact', contactRoutes);
 
+app.get('/', (req, res) => res.send('🌿 AyurVeda Backend API Server is Live!'));
 app.get('/api/health', (req, res) => res.json({ status: 'AyurVeda API Running' }));
 
 app.use(notFound);
